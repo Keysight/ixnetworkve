@@ -1,5 +1,5 @@
 module "App" {
-	source = "git::https://github.com/armdupre/terraform-azurerm-module-ixnetwork-cloud-app.git?ref=11.0.0"
+	source = "git::https://github.com/armdupre/terraform-azurerm-module-ixnetwork-cloud-app.git?ref=26.6.0"
 	AdminUserName = local.AppAdminUserName
 	Eth0SubnetId = module.Vnet.PublicSubnet.id
 	Eth1SubnetId = module.Vnet.PrivateSubnet.id
