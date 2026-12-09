@@ -16,7 +16,7 @@ module "App" {
 }
 
 module "Agent1" {
-	source = "git::https://github.com/armdupre/terraform-azurerm-module-ixnetwork-cloud-agent.git?ref=26.6.0.spoke"
+	source = "git::https://github.com/armdupre/terraform-azurerm-module-ixnetwork-cloud-agent.git?ref=26.6.0"
 	Eth0SubnetId = module.Vnet.PublicSubnet.id
 	Eth1SubnetId = module.Vnet.PrivateSubnet.id
 	Eth2IpAddresses = local.Agent1Eth2IpAddresses

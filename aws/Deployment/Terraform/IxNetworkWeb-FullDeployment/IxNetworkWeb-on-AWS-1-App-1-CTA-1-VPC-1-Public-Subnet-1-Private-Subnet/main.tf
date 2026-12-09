@@ -12,7 +12,7 @@ module "App" {
 }
 
 module "Agent1" {
-	source = "git::https://github.com/Keysight/terraform-aws-module-ixnetwork-cloud-agent.git?ref=26.6.0.spoke"
+	source = "git::https://github.com/Keysight/terraform-aws-module-ixnetwork-cloud-agent.git?ref=26.6.0"
 	Eth0SecurityGroupId = module.Vpc.PublicSecurityGroup.id
 	Eth0SubnetId = module.Vpc.PublicSubnet.id
 	Eth1SecurityGroupId = module.Vpc.PrivateSecurityGroup.id
